@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.css">
+    <title>todo List</title>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <h1>My Todo List</h1>
+            <div class="todo-main">
+                <div class="todo-header">
+                    <h3>ToDo List </h3>
+                    <img src="./img/check-mark.png" alt="check-mark">
+                </div>
+
+                <div class="todo-body">
+                    <input type="text" placeholder="Add your items" id="input-add-todo">
+                    <img src="./img/plus.png" alt="plus" id="add-button">
+                </div>
+                
+                <div class="filter" id="filters">
+                    <button data-filter="all" class="active">Все</button>
+                    <button data-filter="active">Активные</button>
+                    <button data-filter="completed">Выполненные</button>
+                </div>
+                <ul id="list-items" class="list-items">
+
+                </ul>
+
+            </div>
+        </div>
+    </main>
+    <div id="edit-modal" style="display:none; position:fixed; top:30%; left:50%; transform:translate(-50%, -50%);
+    background:white; padding:20px; border:1px solid #ccc; box-shadow:0 0 10px rgba(0,0,0,0.3); z-index:1000;">
+        <input type="text" id="edit-input" style="width:300px; padding:5px;" />
+        <button id="save-edit">Сохранить</button>
+        <button id="cancel-edit">Отмена</button>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

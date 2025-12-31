@@ -1,0 +1,17 @@
+.todo-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-left: 5px;
+    justify-content: center;
+}
+
+.todo-header img{
+    width: 55px;
+    height: 55px;
+}
+
+.todo-header h3{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
